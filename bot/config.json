@@ -1,0 +1,7 @@
+{
+  "bot_token": "你的BotToken",
+  "dashboard_host": "0.0.0.0",
+  "dashboard_port": 8080,
+  "sqlite_path": "data/ticket_tool.db",
+  "log_path": "data/logs/bot.log"
+}
